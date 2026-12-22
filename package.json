@@ -1,0 +1,35 @@
+{
+  "name": "react-mini-searchable-select",
+  "version": "1.0.0",
+  "description": "A very small searchable select (dropdown) for React",
+  "author": "Eli Black",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/neoncube2/react-mini-searchable-select.git"
+  },
+  "type": "module",
+  "main": "./index.jsx",
+  "sideEffects": [
+    "*.css"
+  ],
+  "files": [
+    "index.jsx",
+    "style.css"
+  ],
+  "keywords": [
+    "react",
+    "dropdown",
+    "select",
+    "search",
+    "searchable",
+    "filter",
+    "filterable"
+  ],
+  "dependencies": {
+    "classnames": "^2.5.1"
+  },
+  "peerDependencies": {
+    "react": "^19.3.1"
+  }
+}

@@ -1,0 +1,44 @@
+.react-mini-searchable-select {
+	position: relative;
+	flex-direction: column;
+}
+
+.react-mini-searchable-select select {
+	/* TODO: Could use popper? */
+	position: absolute;
+	top: 2em;
+	left: 0;
+	/* appearance: base-select; */
+}
+
+.react-mini-searchable-select.closed select {
+	display: none;
+}
+
+.react-mini-searchable-select input::placeholder {
+	color: black;
+}
+
+.react-mini-searchable-select .input-and-icon {
+	position: relative;
+}
+
+.react-mini-searchable-select .icon {
+	/* TODO: Might be a better way to do all of this positioning? */
+	background: white;
+	position: absolute;
+	/* To show the border. Hmm... */
+	right: 1px;
+	top: 2px;
+	/* Half the width of the icon */
+	padding-right: 6.6px;
+	padding-left: 6.6px;
+	pointer-events: none;
+	/* 1px for the border :/ */
+	height: calc(100% - 4px);
+	align-items: center;
+}
+
+.react-mini-searchable-select option.blank-option {
+	height: 0px;
+}

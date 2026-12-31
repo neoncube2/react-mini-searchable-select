@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useReducer, useRef, useCallback, useMemo } from 'react';
 
-const ReactMiniSearchableSelect = React.memo((props) => {
+const SelectOption = React.memo((props) => {
 	const {
 		option,
 		scrollToOptionIfSelected
@@ -10,10 +10,11 @@ const ReactMiniSearchableSelect = React.memo((props) => {
 		<option
 			ref={optionElement => scrollToOptionIfSelected(optionElement, option.value)}
 			value={option.value}
+			onClick={event => alert('option clicked')}
 		>
 			{option.label}
 		</option>
 	);
 });
 
-export default ReactMiniSearchableSelect;
+export default SelectOption;

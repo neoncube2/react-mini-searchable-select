@@ -14,6 +14,7 @@ const SearchableSelect = React.memo((props) => {
 			noResultsMessage="No results"
 			searchFunc={defaultSearchFunc}
 			selectArrowIcon={<DefaultArrowIcon />}
+			maxNumOptionsToShow={10}
 			{...props}
 		/>
 	);
